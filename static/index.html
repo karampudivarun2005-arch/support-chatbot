@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ExampleDesk | Support assistant</title><link rel="stylesheet" href="/style.css"></head>
+<body>
+<header><a href="/" class="brand"><span class="logo">ED</span> ExampleDesk</a><div class="status"><span>●</span> Local knowledge base</div></header>
+<main>
+<section class="intro"><span class="eyebrow">CUSTOMER SUPPORT DEMO</span><h1>Find answers.<br><em>Keep the context.</em></h1><p>Explore a fictional SaaS support desk. Every answer is retrieved from a documented policy, with its article reference.</p><span class="pill">BM25 search · Python · SQLite</span></section>
+<div class="layout">
+<section class="card chat" aria-label="Support chat">
+<div class="card-header"><div><span class="label">SUPPORT ASSISTANT</span><h2>How can I help?</h2></div><button class="outline" id="reset" type="button">New chat</button></div>
+<div id="messages" aria-live="polite" class="messages"><div class="welcome" id="welcome"><h3>Start with a common question</h3><div class="prompts"><button>How can I reset my password?</button><button>How do I request a refund?</button><button>How do I export reports?</button><button>How can I invite a teammate?</button></div></div></div>
+<div id="error" role="alert"></div><form id="form"><label class="sr-only" for="message">Your question</label><input id="message" placeholder="Ask about billing, accounts or product features…" maxlength="800" required autocomplete="off"><button id="send" type="submit">Send <span aria-hidden="true">↗</span></button></form>
+<p class="fine">Retrieval-based assistant, not a generative AI or live support agent. Do not enter sensitive information.</p>
+</section>
+<aside class="card analytics"><span class="label">YOUR SESSION</span><h2>Conversation insights</h2><p>SQL-powered dashboard updates as you ask questions.</p><div class="metrics"><div><span>Questions</span><b id="total">0</b></div><div><span>Match rate</span><b id="rate">0%</b></div><div><span>Unmatched</span><b id="unmatched">0</b></div></div><h3>Topics</h3><div id="bars" class="bars">Ask a question to see your topics.</div><div class="note"><b>Traceable by design</b><p>Matched answers include an internal article ID. Unknown questions get a fallback instead of invented policies.</p></div></aside>
+</div>
+</main><footer>ExampleDesk is a portfolio demonstration. All company policies and article data are fictional.</footer><script src="/app.js" defer></script>
+</body></html>
