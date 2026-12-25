@@ -1,5 +1,9 @@
 # ExampleDesk · Customer Support Assistant
 
+[![Tests](https://github.com/karampudivarun2005-arch/support-chatbot/actions/workflows/tests.yml/badge.svg)](https://github.com/karampudivarun2005-arch/support-chatbot/actions/workflows/tests.yml)
+
+The first published [GitHub Actions run](https://github.com/karampudivarun2005-arch/support-chatbot/actions/runs/51735216129) completed successfully.
+
 A self-contained support chatbot for a fictional SaaS company. It retrieves articles using BM25, returns traceable answers without generating invented policies, stores chat history in SQLite and visualizes per-session conversation statistics.
 
 **Stack:** Python 3.10+, SQLite, HTTP/JSON, HTML, CSS and JavaScript. No API key, third-party package or external model is needed.
@@ -7,7 +11,7 @@ A self-contained support chatbot for a fictional SaaS company. It retrieves arti
 ## Quick start
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/karampudivarun2005-arch/support-chatbot.git
 cd support-chatbot
 python app.py
 ```
